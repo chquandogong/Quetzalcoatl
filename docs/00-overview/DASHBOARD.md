@@ -1,6 +1,6 @@
 # DASHBOARD — Quetzalcoatl v3.4.0
 
-> 상태: v3.4.0 공개 배포 진행 · 날짜: 2026-11-10 · 소유자: Quetzalcoatl OS
+> 상태: v3.4.0 GitHub 게시 완료 · 날짜: 2026-11-10 · 소유자: Quetzalcoatl OS
 > 정본: 이 파일. HTML은 읽기용 미러다. 외부 게시 상태는 배포 실행 기록으로 확인한다.
 
 ## 현재 작업
@@ -9,13 +9,13 @@
 - 소스: `docs/memory-provenance-resume`, 기반 `fe3c4b1`. 이전 Codex v3.2.0과 Claude v3.3.0은 `local-evidence/`에 백업했다.
 - 검증: 로컬 구조 검사와 독립 에이전트의 네 문서 시뮬레이션을 완료했다. Claude 독립 검토는 OAuth 만료로 미수행이며 실제 Claude–GPT 교차검증·장기 운용 검증을 주장하지 않는다(§5.6).
 - 설치: Codex·Claude 개인 스킬 세 파일은 원천과 SHA-256이 같다. 이 Windows 호스트에는 Quetzalcoatl 플러그인 설치가 없어 기존 개인 스킬 경로를 검증한다.
-- 게시: 사용자가 v3.4.0 push·태그·배포를 승인했다. main·주석 태그·GitHub Release·Wiki를 순서대로 게시하고 결과를 기록한다. 기존 Claude live artifact는 같은 URL에 게시할 도구가 없어 미갱신 상태다.
+- 게시: 사용자 승인 범위의 main·주석 태그·[GitHub Release](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.4.0)·[Wiki](https://github.com/chquandogong/Quetzalcoatl/wiki)를 게시했다. 릴리스 커밋의 [CI](https://github.com/chquandogong/Quetzalcoatl/actions/runs/42793505280)는 성공했고 실제 내려받은 자산의 해시도 원천과 같다. 기존 Claude live artifact는 같은 URL에 게시할 도구가 없어 미갱신 상태다.
 - 근거: [변경 요약](../../CHANGELOG.md#340---2026-11-10) · [로컬 검증](../04-quality/verify-runs/2026-11-10-v3.4.0-local.md) · [공개 배포 기록](../04-quality/verify-runs/2026-11-10-v3.4.0-release.md).
 
 ## 재개 지점
 
-- 산출물 체크포인트: 원칙 변경 `6620f4a` 이후 릴리스 문서 정리. 정확한 공개 커밋·태그·원격 실행은 배포 기록과 Git refs로 확인한다.
-- 실행 상태: 로컬 검증·개인 설치 동기화 완료. 외부 게시와 미수행 경로는 배포 기록에 별도 표시한다.
+- 산출물 체크포인트: 원칙 변경 `6620f4a`, 공개 태그 v3.4.0의 대상 `2a98dd9`, Wiki `571d370`. 이후 배포 증거 문서만 main에 추가하며 태그는 유지한다.
+- 실행 상태: 로컬 검증·개인 설치 동기화·GitHub 게시 완료. 실제 Claude–GPT 교차검증·기존 live artifact 갱신·새 세션 호출은 미완료이며 배포 기록에 별도 표시한다.
 - 복원 방식: 이 문서를 읽는 새 세션은 기록으로 재구성한 상태이며, 원래 세션 복원을 뜻하지 않는다.
 
 <details>
