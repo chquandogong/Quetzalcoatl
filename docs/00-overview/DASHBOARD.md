@@ -1,4 +1,25 @@
-# DASHBOARD — Quetzalcoatl v3.3.0
+# DASHBOARD — Quetzalcoatl v3.4.0
+
+> 상태: 로컬 후보 · 날짜: 2026-11-10 · 소유자: Quetzalcoatl OS
+> 정본: 이 파일. HTML은 읽기용 미러다. 마지막 공개 릴리스는 v3.3.0이다.
+
+## 현재 작업
+
+- 범위: 기존 기억 검색·저장 권위·추출 근거·실행 상태 복원·측정/판단 구분의 다섯 원칙 반영(D20).
+- 소스: `docs/memory-provenance-resume`, 기반 `fe3c4b1`. 이전 Codex v3.2.0과 Claude v3.3.0은 `local-evidence/`에 백업했다.
+- 검증: 로컬 구조 검사 전체 통과, 독립 에이전트의 네 문서 시뮬레이션에서 수정 필요 지적 없음. 같은 모델 검토이며 실제 Claude–GPT 교차검증·장기 운용 실험은 수행하지 않았다.
+- 설치: Codex·Claude 개인 스킬의 세 파일을 동기화했고 원천과 SHA-256 일치를 확인했다. 플러그인 버전 캐시는 변경하지 않았다.
+- 게시: 원격 push·태그·Release·Wiki 발행·live 미러 redeploy는 수행하지 않는다.
+- 근거: [변경 요약](../../CHANGELOG.md#unreleased) · [검증 기록](../04-quality/verify-runs/2026-11-10-v3.4.0-local.md).
+
+## 재개 지점
+
+- 산출물 체크포인트: 기반 `fe3c4b1` 이후 로컬 변경. 최종 커밋은 `git log -1`로 확인한다.
+- 실행 상태: 로컬 검증·개인 설치 동기화 완료. 다음 세션은 검증 기록과 설치 해시를 확인한다.
+- 복원 방식: 이 문서를 읽는 새 세션은 기록으로 재구성한 상태이며, 원래 세션 복원을 뜻하지 않는다.
+
+<details>
+<summary>이전 공개판 v3.3.0 기록 — 아래 상태·검증은 2026-10-27 당시의 기록</summary>
 
 > 상태: **v3.3.0 released — 검증표(기능 지도) 프로토콜 · 증거 범위 · 완료 상태 · 라운드 예산 · 행동 테스트 복귀 · 자기 적용(VERIFY) — 재설치·미러·Release 게시(사이클 종료)** · 날짜: 2026-10-27 · 소유자: Quetzalcoatl OS · 승인: CHENGHAO QUAN
 > 정본(SSOT): 이 파일 · 보기 좋은 미러: live artifact(읽기용, §7.2)
@@ -69,3 +90,5 @@
 - 저장소: https://github.com/chquandogong/Quetzalcoatl · 태그 `v3.3.0`(latest) · [Release v3.3.0](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.3.0)
 - 문서 지도: [`docs/`](../README.md) · [DECISION_LOG](../02-decisions/DECISION_LOG.md) · [CROSS_VALIDATION_LOG](../02-decisions/CROSS_VALIDATION_LOG.md) · [TEST_PLAN](../04-quality/TEST_PLAN.md) · [VERIFY](../04-quality/VERIFY.md) · [CAPABILITY_MATRIX](../appendix/CAPABILITY_MATRIX.md)
 - 보기 좋은 미러(읽기용): [live artifact](https://claude.ai/code/artifact/3a1da038-a3d6-4146-9f55-0f54e7063443) · 소스 [`docs/assets/dashboard.html`](../assets/dashboard.html) · 정본이 SSOT(§7.2 / §21.3)
+
+</details>

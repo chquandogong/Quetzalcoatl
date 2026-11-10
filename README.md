@@ -16,6 +16,8 @@ Claude-GPT 교차검증 → 문서·대시보드 → 명세·계획 → 구현 �
 
 📖 **[Wiki](https://github.com/chquandogong/Quetzalcoatl/wiki)** — 원칙 · 워크플로우 · 모드 · 검증표 · 자율과 게이트 · FAQ
 
+> 로컬 소스: **v3.4.0 후보**(2026-11-10). 기존 기억 검색·저장 권위·문서 추출 근거·실행 상태 복원·측정과 판단 구분을 보완했다. 마지막 공개판은 v3.3.0이며, 이 후보의 원격 게시·플러그인 배포는 수행하지 않았다. [변경 요약](CHANGELOG.md#unreleased)
+
 ## 왜 이 스킬인가
 
 LLM 조력자는 두 방향으로 미끄러진다. 사용자의 말에 **아첨**해 선호를 그대로 따르거나, 자기 기본값에 **자동화 편향**으로 기대어 맥락을 무시한다. 이 스킬의 거의 모든 조항은 한 원리의 적용이다 — **기본값을 의심하고, 대안 공간을 펼친 뒤, 근거로 고른다.** 그리고 방향·책임·최종 판단은 사람이 가진다.
@@ -85,7 +87,7 @@ flowchart LR
 | 문서·대시보드  | 표준 디렉터리 · 근거 명시 · 산출물 3층(정본은 사실마다 하나) · 자립 자료 · 대시보드와 HTML 미러                 | §6 · §7         |
 | 명세·계획·리뷰 | Spec(규모 범위 포함) · Plan(게이트 표시) · Engineering/Design Review(규모 적합성) · Risk                        | §8~§10          |
 | 검증·배포      | 검증표 8규칙 · 증거 범위 · 완료 상태(검증됨/PR 열림/병합됨/배포됨) · Ship · Retro                               | §11 · §12 · §14 |
-| 자율·회복·협업 | 허용목록 · 합리화 차단표 · 강제 바인딩(있을 때만) · 체크포인트=커밋 · Git · 핸드오프 · `/context`               | §18~§21 · §24   |
+| 자율·회복·협업 | 허용목록 · 합리화 차단표 · 강제 바인딩(있을 때만) · 산출물 체크포인트+실행 상태 · Git · 핸드오프 · `/context` | §18~§21 · §24   |
 
 하위 모드 22개(`/office-hours` `/feasibility` `/alternatives` `/cross-check` `/spec` `/plan` `/eng-review` `/design-review` `/risk-review` `/test-plan` `/dashboard` `/decision-log` `/report` `/present` `/ship` `/retro` `/handoff` `/resume` `/autonomy` `/context` …)는 Claude Code의 별도 명령이 아니라 스킬 본문 §2의 약속이다 — [Wiki › 모드](https://github.com/chquandogong/Quetzalcoatl/wiki/Modes).
 

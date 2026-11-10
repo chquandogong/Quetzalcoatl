@@ -2,7 +2,7 @@
 
 > `/Quetzalcoatl` 한 번으로 켜지는 **의미 우선 AI 프로젝트 운영체제** 스킬. 바로 만들지 않고 의미부터 검증한 뒤, 조사·기획·설계·구현·검증·배포·회고까지 한 워크플로우로 운영한다. 모델 중립(Claude · Claude Code · ChatGPT/GPTs · 일반 LLM 에이전트).
 
-**현재 버전 v3.3.0** (2026-10-27) · [저장소](https://github.com/chquandogong/Quetzalcoatl) · [릴리스](https://github.com/chquandogong/Quetzalcoatl/releases) · [CHANGELOG](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md)
+**로컬 소스 v3.4.0 후보** (2026-11-10), 마지막 공개판 v3.3.0 (2026-10-27). 이 후보의 Wiki는 아직 발행하지 않았다. · [저장소](https://github.com/chquandogong/Quetzalcoatl) · [릴리스](https://github.com/chquandogong/Quetzalcoatl/releases) · [CHANGELOG](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md)
 
 ## 한 문장으로
 

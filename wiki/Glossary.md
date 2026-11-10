@@ -1,4 +1,4 @@
-# 용어집 (§22 부록 A) — v3.3.0
+# 용어집 (§22 부록 A) — v3.4.0
 
 스킬 용어의 정본은 본문 부록 A다. 프로젝트별 보조 용어는 각 프로젝트의 `docs/appendix/GLOSSARY.md`에 둔다(원천은 하나, 배포본에는 필요한 정의만 복사 — §6.2).
 
@@ -8,11 +8,11 @@
 | 안전 게이트(Gate) | 사람 승인 없이 자동 실행하지 않는 비가역·외부·고위험 작업(§1.6). |
 | 자율 수준(Autonomy Level) | L0 신중 / L1 표준 / L2 적극 / L3 완전. 확인 질문을 어디까지 생략할지의 약속. |
 | 실행 허용목록(Allowlist) | 자율 세션에서 확인 없이 실행 가능한 경로/명령/행동의 명시 목록(§18.2). |
-| 체크포인트(Checkpoint) | 안전하게 재개할 수 있는 마지막 지점. 본 스킬에서는 마지막 성공 커밋(§19.1). |
+| 체크포인트(Checkpoint) | 재개 기준이 되는 산출물 판(마지막 성공 커밋 등). 진행 작업은 실행 상태 기록도 함께 확인하며, 커밋만으로 세션 복원을 뜻하지 않는다(§19.1). |
 | 핸드오프(Handoff) | 다른 에이전트/기기가 작업을 이어받도록 공유 상태를 넘기는 것(§21). |
 | commit-as-CAS | 커밋 안착으로 claim을 확정하는 방식. 충돌을 git 충돌로 표면화(§21.2). |
 | 단일 라이터(Single-writer) | 공유 보드에 한 주체만 쓰게 해 동시쓰기 손상을 막는 패턴(§21.2). |
-| 단일 진실 원천(SSOT) | 상태가 갈라질 때 기준이 되는 곳. 본 스킬에서는 git repo(§21.3). |
+| 단일 진실 원천(SSOT) | 같은 사실의 기록이 갈라질 때 기준이 되는 곳. 계획·결정·산출물은 git repo, 별도 실행 도구가 관리하는 상태는 선언한 필드의 기록(§6.4·§21.3). |
 | 결정 대기 | 사람 결정이 필요해 실행을 보류한 항목 묶음(§7, §18.3). |
 | 앵커된 선호(Anchored Preference) | 사용자가 제시한 방향 선호/기본값(prior). 근거가 이길 때만 투명하게 뒤집고, 근소하면 유지(§4.2). |
 | 규모 범위(Scale Envelope) | 설계가 성립해야 하는 명시된 규모 구간(사용자·항목·동시성의 현재→장래). 자릿수가 바뀌면 상호작용 패러다임 전환을 검토한다(§9.2). |
@@ -24,4 +24,4 @@
 
 ---
 
-> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.3.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.
+> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.4.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.

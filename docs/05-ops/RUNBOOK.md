@@ -2,9 +2,13 @@
 
 > 상태: 활성 · 날짜: 2026-10-27 · 소유자: Orchestrator · 승인: CHENGHAO QUAN
 
-## 배포 (현재: v3.3.0)
+## 로컬 후보 (현재: v3.4.0)
 
-소스 진실 원천: `/home/chquan/Quetzalcoatl` (이 repo). 배포 경로 2가지.
+2026-11-10 작업 소스: `D:\AI\Codex\work\quetzalcoatl-memory-principles-20261110` (`docs/memory-provenance-resume`, 기반 `fe3c4b1`). 범위는 로컬 원칙 반영·검증·개인 스킬 동기화다. 이전 Codex v3.2.0·Claude v3.3.0 사본과 해시 기록은 이 checkout의 Git 제외 폴더 `local-evidence/`에 보존한다. 공개판은 v3.3.0이며 이번 작업에서는 push·태그·Release·Wiki 발행·플러그인 캐시 변경을 하지 않는다. 아래 과거 사전승인 기록은 이번 작업 범위를 확장하지 않는다.
+
+## 공개 배포 절차 (마지막 공개판: v3.3.0)
+
+소스 진실 원천은 작업 중인 이 repo다. 과거 환경의 경로는 `/home/chquan/Quetzalcoatl`이었다. 배포 경로 2가지.
 
 ```mermaid
 flowchart TD
@@ -13,7 +17,7 @@ flowchart TD
   A -- 개인 스킬 심볼릭 --> L[~/.claude/skills 심볼릭이면 즉시 반영]
 ```
 
-1. **커밋·태그·푸시·GitHub Release 게시**: 본 사이클에서 수행(아래 사전승인 목록). Release는 `gh release create vX.Y.Z --latest --notes-file <CHANGELOG 발췌>` — 태그 푸시만으로는 Release 페이지가 생기지 않는다.
+1. **커밋·태그·푸시·GitHub Release 게시**: 공개 배포가 승인된 사이클에서 수행(아래 과거 사전승인 기록의 적용 범위를 확인). Release는 `gh release create vX.Y.Z --latest --notes-file <CHANGELOG 발췌>` — 태그 푸시만으로는 Release 페이지가 생기지 않는다.
 2. **플러그인 사용자**: 캐시 `…/quetzalcoatl/<버전>/`은 버전별 **사본**이다(심볼릭 아님). 최신(현재 3.3.0)을 받으려면 재설치/업데이트:
    ```text
    /plugin marketplace update quetzalcoatl   # 또는 marketplace add 재실행
@@ -38,7 +42,7 @@ flowchart TD
 
 ## 검증
 
-- `grep '^version:' skills/Quetzalcoatl/SKILL.md` → `3.3.0`.
+- `grep '^version:' skills/Quetzalcoatl/SKILL.md` → `3.4.0`(로컬 후보).
 - `bash scripts/validate-local.sh` → `ALL OK`(CI `validate.yml`과 동등한 구조 검사 10항목 + living-doc 드리프트 가드; 릴리스 커밋 전에는 `--no-living`). 번들 신선도(`scripts/build-paste-bundle.sh` 재빌드 diff 0)도 여기 포함.
 - 검증표: [VERIFY.md](../04-quality/VERIFY.md)(이 저장소 자신의 C-29 — 표면·구동 수단·기능 지도·실행 기록 `verify-runs/`). 릴리스 뒤 V-3(플러그인 로드)·V-5(미러)·V-6(원격 CI) 실행 기록을 추가한다.
 - 재설치 후 플러그인 캐시(또는 개인 스킬 폴더)에 `SKILL.md`와 **`TEMPLATES.md`가 함께** 있는지 확인 — 한 세트(v3.0.0 분리 구조).

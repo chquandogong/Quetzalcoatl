@@ -1,4 +1,4 @@
-# 모드 (§2) — v3.3.0
+# 모드 (§2) — v3.4.0
 
 `/Quetzalcoatl` 하나가 전체 워크플로우를 켜는 **마스터 명령**이고, 아래 하위 모드는 그 안의 단계로 바로 들어가는 입구다. 모드는 Claude Code에 등록된 별도 슬래시 명령이 아니라 **스킬 본문 §2의 약속**이다 — 스킬이 켜진 세션에서 `/office-hours`처럼 쓰면 그 단계로 전환되고, 명령을 정확히 쓰지 않아도 의도가 비슷하면 적용된다.
 
@@ -23,7 +23,7 @@
 | `/ship` | 배포 전 체크리스트와 릴리즈 판단을 만든다 (§12.1) |
 | `/retro` | 회고, 배운 점, 다음 개선을 정리한다 (§12.2) |
 | `/handoff` | 다른 에이전트·기기가 이어받게 핸드오프 보드(대시보드)를 갱신한다 (§21) |
-| `/resume` | 마지막 커밋(체크포인트)에서 작업을 안전하게 재개한다 (§19) |
+| `/resume` | 산출물 체크포인트와 실행 상태를 확인해 작업을 재개한다 (§19) |
 | `/autonomy` | 자율 수준(L0~L3)과 실행 허용목록을 설정한다 (§18) |
 | `/context` | 프로젝트 목표·제약·현재 단계·열린 결정·최근 변경을 **벤더-중립 휴대용 브리핑**으로 합성한다 (§24) |
 
@@ -31,4 +31,4 @@
 
 ---
 
-> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.3.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.
+> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.4.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.

@@ -93,7 +93,7 @@ write("Glossary.md", "\n".join(out) + footer)
 
 # --- Release history ---
 entries = re.findall(r"^## \[(\d+\.\d+\.\d+)\] - (\d{4}-\d{2}-\d{2})\s*\n\n(.+?)\n", C, re.M)
-out = [f"# 릴리스 이력 — 최신 v{VER}", "",
+out = [f"# 릴리스 이력 — 소스 v{VER}", "",
        f"각 항목의 첫 문장만 모았다. 전문(Added / Changed / Verified / Note)은 [`CHANGELOG.md`]({CL_URL}), 릴리스 노트는 [GitHub Releases](https://github.com/chquandogong/Quetzalcoatl/releases).", "",
        "| 버전 | 날짜 | 한 줄 |", "| --- | --- | --- |"]
 for v, d, first in entries:

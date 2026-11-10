@@ -1,4 +1,4 @@
-**🪶 Quetzalcoatl v3.3.0**
+**🪶 Quetzalcoatl v3.4.0 로컬 후보**
 
 - [Home](Home)
 - [설치](Installation)

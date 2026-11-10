@@ -1,4 +1,4 @@
-# 릴리스 이력 — 최신 v3.3.0
+# 릴리스 이력 — 소스 v3.4.0
 
 각 항목의 첫 문장만 모았다. 전문(Added / Changed / Verified / Note)은 [`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md), 릴리스 노트는 [GitHub Releases](https://github.com/chquandogong/Quetzalcoatl/releases).
 
@@ -23,4 +23,4 @@
 
 ---
 
-> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.3.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.
+> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.4.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.

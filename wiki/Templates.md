@@ -1,4 +1,4 @@
-# 템플릿 C-1~C-29 (§22 부록 C) — v3.3.0
+# 템플릿 C-1~C-29 (§22 부록 C) — v3.4.0
 
 규칙(본문)이 쓰는 **양식**은 [`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)에 있다. 에이전트 환경에서는 필요한 C-N만 그때 읽고(규율), 도구 없는 챗 환경에서는 페이스트 번들 끝에 전부 포함된다. 템플릿 파일도 번들도 없으면 아래 색인의 이름과 "쓰는 절"이 최소 명세다(즉석 생성).
 
@@ -36,4 +36,4 @@
 
 ---
 
-> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.3.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.
+> 이 페이지는 **생성물**이다(`scripts/build-wiki.py`, v3.4.0 기준). 정본은 [`SKILL.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/SKILL.md)·[`TEMPLATES.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/skills/Quetzalcoatl/TEMPLATES.md)·[`CHANGELOG.md`](https://github.com/chquandogong/Quetzalcoatl/blob/main/CHANGELOG.md) — 고치려면 정본을 고친 뒤 다시 생성한다.
