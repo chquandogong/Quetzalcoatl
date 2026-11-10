@@ -2,11 +2,11 @@
 
 > 상태: 활성 · 날짜: 2026-10-27 · 소유자: Orchestrator · 승인: CHENGHAO QUAN
 
-## 로컬 후보 (현재: v3.4.0)
+## 현재: v3.4.0
 
-2026-11-10 작업 소스: `D:\AI\Codex\work\quetzalcoatl-memory-principles-20261110` (`docs/memory-provenance-resume`, 기반 `fe3c4b1`). 범위는 로컬 원칙 반영·검증·개인 스킬 동기화다. 이전 Codex v3.2.0·Claude v3.3.0 사본과 해시 기록은 이 checkout의 Git 제외 폴더 `local-evidence/`에 보존한다. 공개판은 v3.3.0이며 이번 작업에서는 push·태그·Release·Wiki 발행·플러그인 캐시 변경을 하지 않는다. 아래 과거 사전승인 기록은 이번 작업 범위를 확장하지 않는다.
+2026-11-10 사용자가 이 대화에서 v3.4.0 push·태그·배포를 명시적으로 승인했다. 작업 소스는 `D:\AI\Codex\work\quetzalcoatl-memory-principles-20261110` (`docs/memory-provenance-resume`, 원칙 변경 `6620f4a`, 기반 `fe3c4b1`)다. 기존 개인 설치 백업과 해시는 Git 제외 폴더 `local-evidence/`에 보존한다. 실제 게시·설치·검증 상태는 [배포 실행 기록](../04-quality/verify-runs/2026-11-10-v3.4.0-release.md)을 따른다. 강제 푸시·히스토리 재작성은 이 승인에 포함하지 않는다.
 
-## 공개 배포 절차 (마지막 공개판: v3.3.0)
+## 공개 배포 절차
 
 소스 진실 원천은 작업 중인 이 repo다. 과거 환경의 경로는 `/home/chquan/Quetzalcoatl`이었다. 배포 경로 2가지.
 
@@ -18,12 +18,12 @@ flowchart TD
 ```
 
 1. **커밋·태그·푸시·GitHub Release 게시**: 공개 배포가 승인된 사이클에서 수행(아래 과거 사전승인 기록의 적용 범위를 확인). Release는 `gh release create vX.Y.Z --latest --notes-file <CHANGELOG 발췌>` — 태그 푸시만으로는 Release 페이지가 생기지 않는다.
-2. **플러그인 사용자**: 캐시 `…/quetzalcoatl/<버전>/`은 버전별 **사본**이다(심볼릭 아님). 최신(현재 3.3.0)을 받으려면 재설치/업데이트:
+2. **플러그인 사용자**: 캐시 `…/quetzalcoatl/<버전>/`은 버전별 **사본**이다(심볼릭 아님). 최신(현재 3.4.0)을 받으려면 재설치/업데이트:
    ```text
    /plugin marketplace update quetzalcoatl   # 또는 marketplace add 재실행
    /plugin install quetzalcoatl@quetzalcoatl
    ```
-   새 세션에서 `/quetzalcoatl:Quetzalcoatl` 호출 시 최신(현재 3.3.0) 적용.
+   새 세션에서 `/quetzalcoatl:Quetzalcoatl` 호출 시 최신(현재 3.4.0) 적용. 플러그인을 사용하지 않고 개인 스킬 사본을 쓰는 호스트에서는 3·4단계를 따른다.
    ⚠️ **마켓플레이스 클론이 stale이면 재설치가 구버전을 다시 깐다**(2026-07-03 실제 재발 — v3.0.0 재설치 시도가 2.0.1을 재설치). 증상: 캐시에 새 버전 디렉터리가 안 생김. 조치: `git -C ~/.claude/plugins/marketplaces/quetzalcoatl merge --ff-only origin/main`으로 클론을 먼저 최신화한 뒤 `claude plugin update quetzalcoatl@quetzalcoatl`(또는 in-app `/plugin`) 재실행.
 3. **개인 스킬(심볼릭) 사용자**: `~/.claude/skills/Quetzalcoatl`가 이 repo로 심볼릭이면 즉시 반영. 사본이면 복사 갱신.
 4. **Codex 개인 스킬 사용자**: `~/.codex/skills/Quetzalcoatl`도 repo `skills/Quetzalcoatl/`를 복사 갱신(`cp`)한다 — Claude 플러그인과 **별개 설치 경로**라 둘 다 동기해야 한다(예: 2026-06-29 1.4.2→1.6.0 동기). v3.0.0부터 `SKILL.md`+`TEMPLATES.md` **두 파일**이 한 세트다(폴더째 복사).
@@ -42,7 +42,7 @@ flowchart TD
 
 ## 검증
 
-- `grep '^version:' skills/Quetzalcoatl/SKILL.md` → `3.4.0`(로컬 후보).
+- `grep '^version:' skills/Quetzalcoatl/SKILL.md` → `3.4.0`.
 - `bash scripts/validate-local.sh` → `ALL OK`(CI `validate.yml`과 동등한 구조 검사 10항목 + living-doc 드리프트 가드; 릴리스 커밋 전에는 `--no-living`). 번들 신선도(`scripts/build-paste-bundle.sh` 재빌드 diff 0)도 여기 포함.
 - 검증표: [VERIFY.md](../04-quality/VERIFY.md)(이 저장소 자신의 C-29 — 표면·구동 수단·기능 지도·실행 기록 `verify-runs/`). 릴리스 뒤 V-3(플러그인 로드)·V-5(미러)·V-6(원격 CI) 실행 기록을 추가한다.
 - 재설치 후 플러그인 캐시(또는 개인 스킬 폴더)에 `SKILL.md`와 **`TEMPLATES.md`가 함께** 있는지 확인 — 한 세트(v3.0.0 분리 구조).

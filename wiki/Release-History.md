@@ -4,6 +4,7 @@
 
 | 버전 | 날짜 | 한 줄 |
 | --- | --- | --- |
+| [v3.4.0](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.4.0) | 2026-11-10 | 기존 기억·원문·실행 상태를 근거로 연결하는 다섯 원칙. |
 | [v3.3.0](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.3.0) | 2026-10-27 | 검증표(기능 지도) 프로토콜 — 증거는 검사한 범위까지, 완료는 어느 상태인지, 외부 스킬의 권한 문구는 승인이 아니다. |
 | [v3.2.0](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.2.0) | 2026-10-06 | 자립 자료 — 종합 보고서 · 발표 대본 · 요청 시 더빙/영상. |
 | [v3.1.0](https://github.com/chquandogong/Quetzalcoatl/releases/tag/v3.1.0) | 2026-10-06 | 산출물 3층 — 확인층 · 설명층 · 기계층. |

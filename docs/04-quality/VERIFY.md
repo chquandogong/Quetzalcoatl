@@ -1,5 +1,7 @@
 # VERIFY — Quetzalcoatl 스킬 (저장소 자신에 C-29 적용 · dogfooding)
 
+> **v3.4.0 현재 실행:** [QZ-340-RELEASE](verify-runs/2026-11-10-v3.4.0-release.md)와 [로컬 검증](verify-runs/2026-11-10-v3.4.0-local.md)을 참조한다. 아래 v3.3.0 행의 통과를 새 버전·Windows 환경의 통과로 승격하지 않는다. v3.4.0의 실제 게시·개인 설치·미갱신·미실행은 새 기록에 별도로 남긴다.
+
 > 문서 상태(기준·절차 명세의 완성 여부): 작성 완료 · 절차 구동 확인: V-1·V-2·V-7(R1) · V-2·V-3a·V-5·V-6(R2) · V-8(R3) · 날짜: 2026-10-27 · 소유자: QA Evaluator · 기준 정본: [RUNBOOK 배포·검증 절](../05-ops/RUNBOOK.md) · [TEST_PLAN](TEST_PLAN.md) · [README 설치 절](../../README.md) · 실행 기록 정본: [verify-runs/2026-10-27-v3.3.0.md](verify-runs/2026-10-27-v3.3.0.md)
 > 실행 현황(판정 범위 = 이 호스트 · 각 실행 기록의 커밋, 행별 기록에서 집계): 대상 9건 — 통과 8 · 실패 0 · 차단 0 · 미실행 1(V-3b 새 세션 호출) · 재검증 필요 0 · 최신 실행: R3(V-8) · 2026-10-27 · 10f79f7 · 로컬+GitHub / R2 · 752fc2b
 > 범위: 이 표가 확인하는 조건 = 이 호스트(로컬 리눅스, bash·python3·jq·prettier·Claude Code 플러그인 CLI) · 대상 판 = 각 실행 기록의 커밋. 확인하지 않는 것 = 다른 OS·챗 환경(ChatGPT 등)에서의 번들 붙여넣기 동작(미검증), 스킬 규칙의 행동 효과(그건 [TEST_PLAN v3.3.0](TEST_PLAN.md)의 행동 테스트).

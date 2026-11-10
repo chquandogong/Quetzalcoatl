@@ -16,7 +16,7 @@ Claude-GPT 교차검증 → 문서·대시보드 → 명세·계획 → 구현 �
 
 📖 **[Wiki](https://github.com/chquandogong/Quetzalcoatl/wiki)** — 원칙 · 워크플로우 · 모드 · 검증표 · 자율과 게이트 · FAQ
 
-> 로컬 소스: **v3.4.0 후보**(2026-11-10). 기존 기억 검색·저장 권위·문서 추출 근거·실행 상태 복원·측정과 판단 구분을 보완했다. 마지막 공개판은 v3.3.0이며, 이 후보의 원격 게시·플러그인 배포는 수행하지 않았다. [변경 요약](CHANGELOG.md#unreleased)
+> **v3.4.0**(2026-11-10). 기존 기억 검색·저장 권위·문서 추출 근거·실행 상태 복원·측정과 판단 구분을 보완했다. [변경 요약](CHANGELOG.md#340---2026-11-10) · [배포·검증 범위](docs/04-quality/verify-runs/2026-11-10-v3.4.0-release.md)
 
 ## 왜 이 스킬인가
 
@@ -124,7 +124,7 @@ Quetzalcoatl/
 
 1. 결정 기록(대안표 → `DECISION_LOG`) → `SKILL.md`·`TEMPLATES.md` 편집 → 번들 재생성.
 2. `bash scripts/validate-local.sh` — 3중 버전 · 섹션 연속 · 템플릿 포인터 무결성 · frontmatter · 번들 신선도 · wiki 생성 페이지 신선도 · living-doc 드리프트 가드(CI `validate`와 동등).
-3. **실제 Claude↔GPT 교차검증** — 커밋 직후 diff와 본문을 첨부한 적대 검토 브리프를 다른 모델(로컬 Codex CLI)에 넘기고, 결함마다 원장(수정/반박/보류)을 남긴다. 라운드형이면 예산과 종결 상태를 기록한다.
+3. **실제 Claude↔GPT 교차검증** — 커밋 직후 diff와 본문을 첨부한 적대 검토 브리프를 다른 모델에 넘기고, 결함마다 원장(수정/반박/보류)을 남긴다. 라운드형이면 예산과 종결 상태를 기록한다. 다른 모델을 확보하지 못하면 §5.6의 강등과 미수행을 명시하며, 별도 필수 지정 검토가 있다면 §5.2-10에 따라 미완료로 둔다.
 4. 행동 테스트(RED/GREEN, 서브에이전트)와 검증표 자기 적용 — 결과는 미수행까지 정직하게 [`TEST_PLAN`](./docs/04-quality/TEST_PLAN.md)에.
 5. 태그 `vX.Y.Z` → push → GitHub Release → 플러그인 재설치 → 대시보드 미러 redeploy → `VERIFY.md` 실행 기록.
 
@@ -141,7 +141,8 @@ Quetzalcoatl/
 | v2.0.x          | Core Contract 분리 · 로컬 미니멈 탈출(프레이밍 흔들기 · 골짜기 점검)                                             |
 | v3.0.0          | 규칙/양식/번들 소스 분리 · 모드 백킹 · 크기 라우터 · 규모 적합성 · 행동 테스트 복귀                              |
 | v3.1.0 · v3.2.0 | 산출물 3층(정본은 사실마다 하나) · 자립 자료(보고서·대본·파생 렌더)                                              |
-| **v3.3.0**      | **검증표(기능 지도) · 증거 범위 · 완료 상태 · 라운드 예산/원장 · 외부 스킬 포괄 권한 불인정 · C-29 · VERIFY.md** |
+| v3.3.0          | 검증표(기능 지도) · 증거 범위 · 완료 상태 · 라운드 예산/원장 · 외부 스킬 포괄 권한 불인정 · C-29 · VERIFY.md |
+| **v3.4.0**      | **기존 기억 검색 · 저장 권위 · 추출 근거와 읽은 범위 · 실행 상태 복원 · 측정/대리 지표/모델 판단 구분** |
 
 전체는 [`CHANGELOG.md`](./CHANGELOG.md) · [Releases](https://github.com/chquandogong/Quetzalcoatl/releases) · [Wiki › 릴리스 이력](https://github.com/chquandogong/Quetzalcoatl/wiki/Release-History).
 
