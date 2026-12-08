@@ -20,7 +20,10 @@ cd "$WORK/wiki"
 git add -A
 if git diff --cached --quiet; then echo "변경 없음 — 위키가 이미 최신"; exit 0; fi
 SRC=$(git -C "$OLDPWD" rev-parse --short HEAD)
-git -c user.name="${GIT_AUTHOR_NAME:-CHENGHAO QUAN}" -c user.email="${GIT_AUTHOR_EMAIL:-chquan@dogu.xyz}" commit -q -m "wiki: sync from repo wiki/ @ $SRC"
+# 공개 위키 커밋에 실명·회사 메일이 박히지 않도록 기본값은 GitHub noreply. 환경변수로 덮어쓸 수 있다.
+WIKI_NAME="${GIT_AUTHOR_NAME:-$(git config user.name 2>/dev/null || echo chquandogong)}"
+WIKI_EMAIL="${GIT_AUTHOR_EMAIL:-113410044+chquandogong@users.noreply.github.com}"
+git -c user.name="$WIKI_NAME" -c user.email="$WIKI_EMAIL" commit -q -m "wiki: sync from repo wiki/ @ $SRC"
 if [ "${1:-}" = "--dry-run" ]; then git --no-pager show --stat HEAD | tail -n +1; echo "(dry-run: push 생략)"; exit 0; fi
 git push -q origin HEAD:master 2>/dev/null || git push -q origin HEAD:main
 echo "published: $(git rev-parse --short HEAD) → $REMOTE ($(ls *.md | wc -l) pages)"
