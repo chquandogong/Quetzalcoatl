@@ -72,7 +72,7 @@
 ## 재개 지점 (체크포인트)
 
 - 마지막 성공 커밋: **v3.3.0 released** — tag `v3.3.0` · push · GitHub Release(latest, 사전승인) · 플러그인 재설치 · 미러 redeploy — 상세는 [verify-runs R2](../04-quality/verify-runs/2026-10-27-v3.3.0.md).
-- 다음 작업: dogu-bt 검증표 후속(컨테이너에서 V-6~V-8 · 실로봇 행은 사람 · CI 토큰 교체는 사람) — 그 외 유휴. (완료 2026-10-27) GitHub Wiki 발행 — [wiki](https://github.com/chquandogong/Quetzalcoatl/wiki) 18페이지, VERIFY V-8.
+- 다음 작업: dogu-bt 검증표 후속(컨테이너에서 V-6~V-8 · 실로봇 행은 사람 · 외부 CI 후속은 사람) — 그 외 유휴. (완료 2026-10-27) GitHub Wiki 발행 — [wiki](https://github.com/chquandogong/Quetzalcoatl/wiki) 18페이지, VERIFY V-8.
 
 ## 사람 결정 대기
 
